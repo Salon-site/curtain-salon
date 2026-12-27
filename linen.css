@@ -36,15 +36,20 @@
   background:linear-gradient(105deg,transparent 30%,rgb(255 255 255 / 18%) 50%,transparent 70%);
   transform:translateX(-120%);
 }
-@media (hover:hover) and (prefers-reduced-motion:no-preference) {
-  .primary:hover,.secondary:hover,.menu-toggle:hover {
-    transform:translateY(-2px);
-    box-shadow:0 5px 15px rgb(203 163 83 / 24%);
+@media (prefers-reduced-motion:no-preference) {
+  .primary::after,.secondary::after,.menu-toggle::after {
+    animation:button-wave 3s ease-out infinite;
   }
-  .primary:hover::after,.secondary:hover::after,.menu-toggle:hover::after {
-    animation:button-wave .8s ease-out;
+  @keyframes button-wave {
+    0% {transform:translateX(-120%)}
+    27%,100% {transform:translateX(120%)}
   }
-  @keyframes button-wave {to {transform:translateX(120%)}}
+  @media (hover:hover) {
+    .primary:hover,.secondary:hover,.menu-toggle:hover {
+      transform:translateY(-2px);
+      box-shadow:0 5px 15px rgb(203 163 83 / 24%);
+    }
+  }
 }
 @media (prefers-reduced-motion:reduce) {
   .primary,.secondary,.menu-toggle {transition:none}
