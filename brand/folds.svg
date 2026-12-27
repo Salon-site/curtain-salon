@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 450" preserveAspectRatio="xMidYMid slice"><title>Этюд драпировки в сине-зелёных тонах</title><defs><linearGradient id="fold" x1="0" x2=".97" y1="0" y2=".28" gradientUnits="objectBoundingBox" spreadMethod="reflect"><stop stop-color="#133c43"/><stop offset=".29" stop-color="#35616a"/><stop offset=".60" stop-color="#93b1b6"/><stop offset=".74" stop-color="#6f969e"/><stop offset="1" stop-color="#294f56"/></linearGradient><pattern id="thread" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1h4M1 0v4" stroke="#edf1eb" stroke-width=".5" opacity=".18"/></pattern></defs><path fill="#335a61" d="M0 0h440v450H0z"/><path d="M-90 -10 C-78 110 -148 164 -175 246 S-198 388 -285 470 l70 0 C-152 360 -149 320 -126 244 S-32 70 -45 -10Z" fill="url(#fold)"/>
+<path d="M-45 -10 C-33 110 -103 164 -130 246 S-153 388 -240 470 l70 0 C-107 360 -104 320 -81 244 S13 70 0 -10Z" fill="url(#fold)"/>
+<path d="M0 -10 C12 110 -58 164 -85 246 S-108 388 -195 470 l70 0 C-62 360 -59 320 -36 244 S58 70 45 -10Z" fill="url(#fold)"/>
+<path d="M45 -10 C57 110 -13 164 -40 246 S-63 388 -150 470 l70 0 C-17 360 -14 320 9 244 S103 70 90 -10Z" fill="url(#fold)"/>
+<path d="M90 -10 C102 110 32 164 5 246 S-18 388 -105 470 l70 0 C28 360 31 320 54 244 S148 70 135 -10Z" fill="url(#fold)"/>
+<path d="M135 -10 C147 110 77 164 50 246 S27 388 -60 470 l70 0 C73 360 76 320 99 244 S193 70 180 -10Z" fill="url(#fold)"/>
+<path d="M180 -10 C192 110 122 164 95 246 S72 388 -15 470 l70 0 C118 360 121 320 144 244 S238 70 225 -10Z" fill="url(#fold)"/>
+<path d="M225 -10 C237 110 167 164 140 246 S117 388 30 470 l70 0 C163 360 166 320 189 244 S283 70 270 -10Z" fill="url(#fold)"/>
+<path d="M270 -10 C282 110 212 164 185 246 S162 388 75 470 l70 0 C208 360 211 320 234 244 S328 70 315 -10Z" fill="url(#fold)"/>
+<path d="M315 -10 C327 110 257 164 230 246 S207 388 120 470 l70 0 C253 360 256 320 279 244 S373 70 360 -10Z" fill="url(#fold)"/>
+<path d="M360 -10 C372 110 302 164 275 246 S252 388 165 470 l70 0 C298 360 301 320 324 244 S418 70 405 -10Z" fill="url(#fold)"/>
+<path d="M405 -10 C417 110 347 164 320 246 S297 388 210 470 l70 0 C343 360 346 320 369 244 S463 70 450 -10Z" fill="url(#fold)"/>
+<path d="M450 -10 C462 110 392 164 365 246 S342 388 255 470 l70 0 C388 360 391 320 414 244 S508 70 495 -10Z" fill="url(#fold)"/>
+<path d="M495 -10 C507 110 437 164 410 246 S387 388 300 470 l70 0 C433 360 436 320 459 244 S553 70 540 -10Z" fill="url(#fold)"/>
+<path d="M540 -10 C552 110 482 164 455 246 S432 388 345 470 l70 0 C478 360 481 320 504 244 S598 70 585 -10Z" fill="url(#fold)"/>
+<path d="M585 -10 C597 110 527 164 500 246 S477 388 390 470 l70 0 C523 360 526 320 549 244 S643 70 630 -10Z" fill="url(#fold)"/>
+<path fill="url(#thread)" d="M0 0h440v450H0z"/></svg>

@@ -1,0 +1,64 @@
+/* Тёплая редакция М'Арт. */
+:root {
+  --sand: #ebd0b3;
+  --clay: #9e6850;
+  --umber: #724936;
+  --espresso: #582e21;
+  --ochre: #cba353;
+  --paper: #faf2e7;
+  --mart-pearl: var(--paper);
+  --mart-petrol: var(--espresso);
+  --mart-ink: #39251d;
+  --mart-slate: var(--umber);
+  --mart-smoke: var(--sand);
+}
+.site-header {background:rgb(250 242 231 / 5%);border-color:rgb(88 46 33 / 12%)}
+.site-header.scrolled {background:rgb(250 242 231 / 10%)}
+.wordmark img {filter:drop-shadow(0 0 1px var(--paper)) drop-shadow(0 0 2px var(--paper))}
+#site-nav a {text-shadow:0 0 2px var(--paper),0 0 4px var(--paper),0 0 6px var(--paper)}
+.menu-toggle {background:rgb(250 242 231 / 85%)}
+.primary {background:var(--espresso);color:var(--paper)}
+.primary:hover {background:var(--umber)}
+:focus-visible {outline-color:var(--espresso)}
+.site-header :focus-visible {outline-offset:3px;box-shadow:0 0 0 3px var(--paper)}
+
+.opening {
+  background:var(--sand);
+  grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);
+  grid-template-areas:"photo copy";
+  min-height:min(820px,92vh);
+}
+.opening-photo {grid-area:photo;object-position:52% center}
+.opening-copy {
+  grid-area:copy;padding:calc(var(--bar-height) + 36px) clamp(24px,4vw,74px) 50px;
+  color:var(--espresso);
+}
+.opening-location {width:fit-content;text-align:center;margin-bottom:clamp(24px,4vw,72px);color:var(--umber);font-size:.96rem}
+.opening-location img {display:block;width:145px;height:auto;margin:0 auto 4px}
+.opening h1 {max-width:12ch;font-size:clamp(3rem,4.9vw,5.7rem);line-height:1.02}
+.opening h1 + p {margin-top:1.3rem;max-width:48ch}
+.opening .actions {margin-top:2rem}
+.concepts {padding-top:18px}
+.concept-grid article img {border-bottom:4px solid var(--clay)}
+.concept-grid article + article img {border-color:var(--ochre)}
+.concept-grid article:target h3 {text-decoration-color:var(--ochre)}
+.atelier {border-color:var(--clay);color:var(--espresso)}
+.atelier h2 {max-width:15ch}
+.booking {background:var(--sand)}
+.booking-copy {align-self:center}
+.booking input:not([type=radio]),.booking textarea,.booking select {background:var(--paper)}
+.demo {border-color:var(--clay)}
+.choices label:has(:checked) input {accent-color:var(--ochre)}
+.site-footer {padding-top:4px;border-top:2px solid var(--ochre)}
+.site-footer a:hover {color:var(--sand)}
+
+@media (max-width:760px) {
+  .opening {display:grid;grid-template-columns:1fr;grid-template-areas:none;min-height:0;padding:calc(var(--bar-height) + 22px) 0 28px}
+  .opening-copy {display:contents}
+  .opening-location,.opening h1,.opening h1 + p,.opening .actions {margin-inline:clamp(20px,6vw,40px)}
+  .opening-location {grid-row:1;margin-bottom:12px}
+  .opening h1 {grid-row:2;color:var(--espresso);font-size:clamp(2.65rem,8.5vw,3.8rem);margin-bottom:20px}
+  .opening-photo {grid-area:auto;grid-row:3;height:clamp(220px,56vw,380px);object-position:center 57%}
+  .opening h1 + p {grid-row:4;margin-block:20px 0}
+  .opening .actions {grid-row:5;margin-top:18px}
+}

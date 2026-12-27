@@ -1,0 +1,14 @@
+:root {
+  --mart-petrol: #123E43;
+  --mart-pearl: #F2F3EE;
+  --mart-smoke: #A7BFC6;
+  --mart-ink: #203337;
+  --mart-slate: #49646B;
+  --mart-display: Georgia, "Times New Roman", serif;
+  --mart-text: "Segoe UI", Arial, sans-serif;
+  --mart-title: clamp(2.5rem, 5.4vw, 5rem);
+  --mart-heading: clamp(1.8rem, 3.4vw, 3rem);
+  --mart-body: 1.125rem;
+  --mart-caption: .875rem;
+  --mart-leading: 1.55;
+}
