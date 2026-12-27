@@ -22,6 +22,34 @@
 :focus-visible {outline-color:var(--espresso)}
 .site-header :focus-visible {outline-offset:3px;box-shadow:0 0 0 3px var(--paper)}
 
+/* Мягкий блик напоминает движение света на ткани. */
+.primary,.secondary,.menu-toggle {
+  position:relative;
+  overflow:hidden;
+  transition:transform .25s ease,box-shadow .25s ease,background-color .25s ease;
+}
+.primary::after,.secondary::after,.menu-toggle::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:linear-gradient(105deg,transparent 30%,rgb(255 255 255 / 18%) 50%,transparent 70%);
+  transform:translateX(-120%);
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  .primary:hover,.secondary:hover,.menu-toggle:hover {
+    transform:translateY(-2px);
+    box-shadow:0 5px 15px rgb(203 163 83 / 24%);
+  }
+  .primary:hover::after,.secondary:hover::after,.menu-toggle:hover::after {
+    animation:button-wave .8s ease-out;
+  }
+  @keyframes button-wave {to {transform:translateX(120%)}}
+}
+@media (prefers-reduced-motion:reduce) {
+  .primary,.secondary,.menu-toggle {transition:none}
+}
+
 .opening {
   background:var(--sand);
   grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);
