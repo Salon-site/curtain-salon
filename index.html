@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <title>М'Арт | Шторы на заказ в Ярославле</title>
+  <link rel="icon" href="brand/favicon-umber.svg">
+  <link rel="stylesheet" href="brand/brand.css">
+  <link rel="stylesheet" href="salon.css">
+  <link rel="stylesheet" href="linen.css">
+  <script src="booking.js" defer></script>
+  <script src="header.js" defer></script>
+</head>
+<body id="top">
+<header class="site-header">
+  <div class="header-bar">
+    <a class="wordmark" href="#top" aria-label="М'Арт, в начало страницы"><img src="brand/logo-umber.svg" alt="М'Арт" width="106" height="40"></a>
+    <a class="primary header-cta" href="#booking" data-mode="consult">Обсудить<span class="cta-tail"> мой проект</span></a>
+    <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Меню разделов"><span aria-hidden="true"></span></button>
+    <nav id="site-nav" aria-label="Разделы сайта">
+      <a href="#home">Для дома</a><a href="#business">Для бизнеса</a><a href="#atelier">Об ателье</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="opening">
+    <div class="opening-copy">
+      <p class="opening-location">
+        <img src="brand/logo-umber.svg" width="145" height="55" alt="М'Арт">
+        Шторы на заказ в Ярославле
+      </p>
+      <h1>Какой свет вы хотите оставить в комнате?</h1>
+      <p>В гостиной хочется видеть утро сквозь лёгкую штору. В номере отеля - задёрнуть портьеры и поспать подольше. В М'Арт мы шьём шторы на заказ для домов, отелей и ресторанов.</p>
+      <div class="actions"><a class="primary" href="#booking" data-mode="consult">Обсудить мой проект</a><a class="secondary" href="#booking" data-mode="measure">Записаться на замер</a></div>
+    </div>
+    <img class="opening-photo" src="images/interiors/linen-afternoon.webp" alt="Солнечный свет проходит сквозь льняную вуаль рядом с карамельной портьерой" width="1536" height="1024">
+  </section>
+  <section class="concepts wrap">
+    <h2>Интерьерные концепции М'Арт</h2>
+    <div class="concept-grid">
+      <article id="home" tabindex="-1"><img loading="lazy" src="images/interiors/living-weave.webp" alt="Льняное переплетение на просвет"><h3>Для дома. Светлая гостиная</h3><p>За тонкой жемчужной шторой видны очертания деревьев. Дневной свет мягко ложится на диван, а тёплые карамельные портьеры по краям окна можно сдвинуть к вечеру. Для вашей гостиной подберём сочетание тканей с учётом того, куда выходят окна и когда вы любите здесь отдыхать.</p></article>
+      <article id="business" tabindex="-1"><img loading="lazy" src="images/interiors/hotel-room.webp" alt="Номер бутик-отеля с бархатными портьерами в сумерках"><h3>Для отелей и ресторанов. Номер в сумерках</h3><p>У окна сине-зелёный бархат кажется почти чёрным. В свете бра на сгибе проступает цвет. Для номера обсудим, насколько темно должно быть у кровати утром. Для зала ресторана - где вечернее солнце попадает на столики. В обоих случаях при выборе ткани учтём, как часто и каким способом вы планируете чистить шторы.</p></article>
+    </div>
+  </section>
+  <section id="atelier" tabindex="-1" class="atelier wrap"><h2>От выбора ткани до последней складки</h2><div><p>М'Арт много лет занимается индивидуальным пошивом штор. При подборе важен не только цвет: лёгкая ткань и плотный бархат по-разному собираются в складки, занимают разное место у открытого окна и требуют разного крепления.</p><p>Поэтому штору и карниз мы рассматриваем вместе. Салон берёт на себя пошив, подбор карнизов, монтаж и навеску. Можно обсудить всё оформление окна с одним ателье.</p></div></section>
+  <section id="booking" class="booking" aria-labelledby="booking-title">
+    <img class="booking-photo" loading="lazy" src="images/interiors/hotel-velvet.webp" alt="Свет на складке сине-зелёного бархата">
+    <div class="booking-copy">
+      <h2 id="booking-title" tabindex="-1">Расскажите о вашем окне</h2>
+      <p class="demo"><strong>Тестовая форма.</strong> Можно использовать вымышленные данные. Заявка не отправляется в салон и не сохраняется.</p>
+      <noscript><p>Для проверки формы включите JavaScript в браузере.</p></noscript>
+      <form id="request" autocomplete="off">
+        <fieldset id="fields" disabled><legend class="sr">Параметры записи</legend>
+          <fieldset class="mode"><legend>Вид записи</legend><div class="choices">
+            <label><input type="radio" name="mode" value="consult" checked>Консультация</label>
+            <label><input type="radio" name="mode" value="measure">Замер</label>
+          </div></fieldset>
+          <p id="mode-hint" class="hint" aria-live="polite"></p>
+          <div class="pair"><label>Как к вам обращаться?<input type="text" maxlength="100"></label>
+            <label>Телефон для связи <span>(обязательно)</span><input id="phone" type="tel" required maxlength="30" placeholder="+7 (___) ___-__-__" aria-describedby="phone-help"></label></div>
+          <p id="phone-help" class="hint">Для теста подойдёт +7 000 000-00-00.</p>
+          <label>Тип помещения<select id="space"><option value="">Можно пропустить</option><option value="home">Квартира или дом</option><option value="hotel">Отель</option><option value="restaurant">Ресторан</option><option value="other">Другое</option></select></label>
+          <label id="area-row" hidden>Город или район<input id="area" type="text" maxlength="160" placeholder="Например, Ярославль" disabled></label>
+          <label>Что важно учесть?<textarea id="details" maxlength="1500" rows="3" aria-describedby="details-hint"></textarea></label>
+          <p id="details-hint" class="hint" aria-live="polite">Например, сколько окон вы хотите оформить.</p>
+          <button class="primary" type="submit">Проверить заявку</button>
+        </fieldset>
+      </form>
+      <section id="result" hidden aria-labelledby="result-title">
+        <h3 id="result-title" tabindex="-1">Тест пройден</h3>
+        <p>До подключения салона звонка не будет. После подключения посетитель увидит сообщение:</p>
+        <blockquote id="confirmation"></blockquote>
+        <button class="secondary" id="again" type="button">Заполнить ещё раз</button>
+      </section>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-layout">
+    <div class="footer-brand">
+      <img src="brand/logo-linen.svg" alt="М'Арт" width="160" height="60">
+      <p>Шторы на заказ в Ярославле</p>
+    </div>
+    <div class="footer-contact">
+      <address>
+        <a class="footer-phone" href="tel:+79998887766">+7 (999) 888-77-66</a>
+        <p>г. Ярославль, пр-т Октября, д. 10</p>
+      </address>
+      <p>Директор: Вертюлина Эльвира Ивановна</p>
+    </div>
+    <a class="footer-top" href="#top">Наверх <span aria-hidden="true">↑</span></a>
+  </div>
+</footer>
+</body>
+</html>
+
